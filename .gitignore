@@ -1,0 +1,4 @@
+frontend/node_modules/.cache
+logs
+backend/__pycache__
+backup0827/
